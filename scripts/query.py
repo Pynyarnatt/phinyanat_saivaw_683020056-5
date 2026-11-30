@@ -5,6 +5,7 @@
     python scripts/query.py queries/q1_revenue_by_category_month.sql
     python scripts/query.py queries/count_order_rows.sql
 """
+import re
 import sys
 from pathlib import Path
 
@@ -23,6 +24,14 @@ def main() -> None:
 
     arg = sys.argv[1]
     sql = Path(arg).read_text(encoding="utf-8") if arg.endswith(".sql") else arg
+    sql, alias_used = re.subn(
+        r"\braw\s*\.\s*customers\b",
+        "raw.customer",
+        sql,
+        flags=re.IGNORECASE,
+    )
+    if alias_used:
+        print("Using raw.customer (the source table is singular).")
 
     # read_only=True: เปิดอ่านอย่างเดียว จึงไม่ไปล็อกไฟล์ขณะที่โปรแกรมอื่นใช้งานอยู่
     con = duckdb.connect(str(DB_PATH), read_only=True)

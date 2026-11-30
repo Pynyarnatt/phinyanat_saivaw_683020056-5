@@ -17,13 +17,18 @@ sys.stdout.reconfigure(encoding="utf-8")
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
-DB_PATH = ROOT / "northwind.duckdb"
+DB_PATH = ROOT / "northwind_dw.duckdb"
 
 # ตารางใน schema raw -> ไฟล์ต้นทาง (มาจาก 2 ระบบ)
 SOURCES = {
     # แหล่ง A: ระบบขายปัจจุบัน
     "customer": "raw/customer.csv",
     "employees": "raw/employees.csv",
+    "order_details": "raw/order_details.csv",
+    "orders": "raw/orders.csv",
+    "products": "raw/products.csv",
+    "shippers": "raw/shippers.csv",
+    "suppliers": "raw/suppliers.csv",
     # แหล่ง B: ระบบขายเดิม (มีเฉพาะใบสั่งซื้อและรายการสินค้า)
     "legacy_orders": "legacy/orders.csv",
     "legacy_order_details": "legacy/order_details.csv",
