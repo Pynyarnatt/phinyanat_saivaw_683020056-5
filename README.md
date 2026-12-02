@@ -13,4 +13,6 @@ python -m pip install -r requirements.txt
 
 ```bash
 python scripts/query.py "SELECT table_name, table_type FROM information_schema.tables WHERE table_schema = 'main_staging' ORDER BY table_name"
+
 ```
+มีแฟนแล้ว

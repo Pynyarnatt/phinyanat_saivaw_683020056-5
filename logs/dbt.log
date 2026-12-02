@@ -12368,3 +12368,972 @@ alter table "northwind_dw"."main_warehouse"."dim_product__dbt_tmp" rename to "di
 [0m08:48:34.614856 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ecda98fff50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ecd9045dd90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ecd9045dcd0>]}
 [0m08:48:34.615326 [debug] [MainThread]: Flushing usage events
 [0m08:48:35.751762 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m17:09:17.037232 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002E60AEAEED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002E60AEAEE10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002E60AEAEC90>]}
+
+
+============================== 17:09:17.044230 | 62936615-5436-443a-9b1c-df7846dd913d ==============================
+[0m17:09:17.044230 [info ] [MainThread]: Running with dbt=1.12.7
+[0m17:09:17.045226 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': '.', 'use_colors': 'True', 'hints_enabled': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'invocation_command': 'dbt parse --profiles-dir .', 'log_path': 'C:\\Users\\Kimshin\\Documents\\Github\\phinyanat_saivaw_683020056-5\\logs'}
+[0m17:09:17.593225 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '62936615-5436-443a-9b1c-df7846dd913d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002E60CCD7350>]}
+[0m17:09:17.691225 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '62936615-5436-443a-9b1c-df7846dd913d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002E60CBFC3B0>]}
+[0m17:09:17.695223 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m17:09:18.048223 [debug] [MainThread]: checksum: b0a56782480c7b64fd2304136f201a92265791ea20411a573454b046b3210e26, vars: {}, profile: northwind_dw, target: dev, version: 1.12.7
+[0m17:09:18.049226 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+'charmap' codec can't decode byte 0x81 in position 73: character maps to <undefined>
+[0m17:09:18.051231 [error] [MainThread]: Traceback (most recent call last):
+  File "C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\.venv\Lib\site-packages\dbt\cli\requires.py", line 198, in wrapper
+    result, success = func(*args, **kwargs)
+                      ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\.venv\Lib\site-packages\dbt\cli\requires.py", line 144, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\.venv\Lib\site-packages\dbt\cli\requires.py", line 295, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\.venv\Lib\site-packages\dbt\cli\requires.py", line 340, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\.venv\Lib\site-packages\dbt\cli\requires.py", line 387, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\.venv\Lib\site-packages\dbt\cli\requires.py", line 403, in wrapper
+    setup_manifest(ctx, write=write, write_perf_info=write_perf_info)
+  File "C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\.venv\Lib\site-packages\dbt\cli\requires.py", line 478, in setup_manifest
+    ctx.obj["manifest"] = parse_manifest(
+                          ^^^^^^^^^^^^^^^
+  File "C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\.venv\Lib\site-packages\dbt\parser\manifest.py", line 2671, in parse_manifest
+    manifest = ManifestLoader.get_full_manifest(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\.venv\Lib\site-packages\dbt\parser\manifest.py", line 353, in get_full_manifest
+    loader = cls(
+             ^^^^
+  File "C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\.venv\Lib\site-packages\dbt\parser\manifest.py", line 304, in __init__
+    self.manifest.state_check = self.build_manifest_state_check()
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\.venv\Lib\site-packages\dbt\parser\manifest.py", line 1210, in build_manifest_state_check
+    project_hashes[name] = FileHash.from_contents(fp.read())
+                                                  ^^^^^^^^^
+  File "C:\Users\Kimshin\AppData\Local\Programs\Python\Python312\Lib\encodings\cp874.py", line 23, in decode
+    return codecs.charmap_decode(input,self.errors,decoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeDecodeError: 'charmap' codec can't decode byte 0x81 in position 73: character maps to <undefined>
+
+[0m17:09:18.054229 [debug] [MainThread]: Command `dbt parse` failed at 17:09:18.054229 after 1.26 seconds
+[0m17:09:18.055227 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002E60AEAEC90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002E604145790>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002E60CEDA9F0>]}
+[0m17:09:18.056226 [debug] [MainThread]: Flushing usage events
+[0m17:09:19.893609 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m17:10:32.045488 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000162E7B90CB0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000162EA2F2720>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000162EA69D5B0>]}
+
+
+============================== 17:10:32.053490 | 2bb8768d-68f1-4e4c-8874-6d569b42a927 ==============================
+[0m17:10:32.053490 [info ] [MainThread]: Running with dbt=1.12.7
+[0m17:10:32.055487 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\Kimshin\\Documents\\Github\\phinyanat_saivaw_683020056-5', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt debug', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'C:\\Users\\Kimshin\\Documents\\Github\\phinyanat_saivaw_683020056-5\\logs'}
+[0m17:10:32.083932 [info ] [MainThread]: dbt version: 1.12.7
+[0m17:10:32.086933 [info ] [MainThread]: python version: 3.12.10
+[0m17:10:32.087930 [info ] [MainThread]: python path: C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\.venv\Scripts\python.exe
+[0m17:10:32.088935 [info ] [MainThread]: os info: Windows-11-10.0.26300-SP0
+[0m17:10:32.300015 [info ] [MainThread]: Using profiles dir at C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5
+[0m17:10:32.302014 [info ] [MainThread]: Using profiles.yml file at C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\profiles.yml
+[0m17:10:32.302014 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\dbt_project.yml
+[0m17:10:32.306337 [info ] [MainThread]: adapter type: duckdb
+[0m17:10:32.306337 [info ] [MainThread]: adapter version: 1.11.1
+[0m17:10:32.626090 [info ] [MainThread]: Configuration:
+[0m17:10:32.628090 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m17:10:32.628090 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m17:10:32.629087 [info ] [MainThread]: Required dependencies:
+[0m17:10:32.630091 [debug] [MainThread]: Executing "git --help"
+[0m17:10:32.701084 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m17:10:32.702082 [debug] [MainThread]: STDERR: "b''"
+[0m17:10:32.702082 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m17:10:32.703078 [info ] [MainThread]: Connection:
+[0m17:10:32.704078 [info ] [MainThread]:   database: northwind_dw
+[0m17:10:32.704078 [info ] [MainThread]:   schema: main
+[0m17:10:32.705155 [info ] [MainThread]:   path: northwind_dw.duckdb
+[0m17:10:32.705155 [info ] [MainThread]:   config_options: None
+[0m17:10:32.706169 [info ] [MainThread]:   extensions: None
+[0m17:10:32.706169 [info ] [MainThread]:   settings: {}
+[0m17:10:32.706169 [info ] [MainThread]:   external_root: .
+[0m17:10:32.707167 [info ] [MainThread]:   use_credential_provider: None
+[0m17:10:32.708180 [info ] [MainThread]:   attach: None
+[0m17:10:32.709170 [info ] [MainThread]:   filesystems: None
+[0m17:10:32.710168 [info ] [MainThread]:   remote: None
+[0m17:10:32.710168 [info ] [MainThread]:   plugins: None
+[0m17:10:32.711172 [info ] [MainThread]:   disable_transactions: False
+[0m17:10:32.712172 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m17:10:33.083687 [debug] [MainThread]: Acquiring new duckdb connection 'debug'
+[0m17:10:33.158381 [debug] [MainThread]: Using duckdb connection "debug"
+[0m17:10:33.158381 [debug] [MainThread]: On debug: select 1 as id
+[0m17:10:33.158381 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m17:10:33.220955 [debug] [MainThread]: SQL status: OK in 0.062 seconds
+[0m17:10:33.221958 [debug] [MainThread]: On debug: Close
+[0m17:10:33.222951 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m17:10:33.222951 [info ] [MainThread]: [32mAll checks passed![0m
+[0m17:10:33.224983 [debug] [MainThread]: Command `dbt debug` succeeded at 17:10:33.224983 after 1.42 seconds
+[0m17:10:33.224983 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m17:10:33.224983 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000162EA524B00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000162EC251A60>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000162E7B90CB0>]}
+[0m17:10:33.225985 [debug] [MainThread]: Flushing usage events
+[0m17:10:35.449095 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m17:10:43.500036 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D3E532BA40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D3E3167770>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D3E3167D10>]}
+
+
+============================== 17:10:43.509079 | bdfaf7e2-0ee4-48ce-81a7-2aad02b2c7fb ==============================
+[0m17:10:43.509079 [info ] [MainThread]: Running with dbt=1.12.7
+[0m17:10:43.510035 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': '.', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'invocation_command': 'dbt parse --profiles-dir .', 'log_path': 'C:\\Users\\Kimshin\\Documents\\Github\\phinyanat_saivaw_683020056-5\\logs'}
+[0m17:10:44.047201 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'bdfaf7e2-0ee4-48ce-81a7-2aad02b2c7fb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D3E57A6600>]}
+[0m17:10:44.148045 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'bdfaf7e2-0ee4-48ce-81a7-2aad02b2c7fb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D3E392B500>]}
+[0m17:10:44.151555 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m17:10:44.493970 [debug] [MainThread]: checksum: b0a56782480c7b64fd2304136f201a92265791ea20411a573454b046b3210e26, vars: {}, profile: northwind_dw, target: dev, version: 1.12.7
+[0m17:10:44.715085 [debug] [MainThread]: Partial parsing enabled: 153 files deleted, 153 files added, 0 files changed.
+[0m17:10:44.715085 [debug] [MainThread]: Partial parsing: added file: northwind_dw://models\staging\stg_legacy_order_details.sql
+[0m17:10:44.716096 [debug] [MainThread]: Partial parsing: added file: northwind_dw://models\staging\stg_order_details.sql
+[0m17:10:44.716096 [debug] [MainThread]: Partial parsing: added file: dbt_duckdb://macros\utils\generate_series.sql
+[0m17:10:44.717087 [debug] [MainThread]: Partial parsing: added file: dbt://macros\materializations\models\incremental\column_helpers.sql
+[0m17:10:44.717087 [debug] [MainThread]: Partial parsing: added file: dbt://macros\etc\datetime.sql
+[0m17:10:44.717087 [debug] [MainThread]: Partial parsing: added file: dbt://macros\utils\date.sql
+[0m17:10:44.718082 [debug] [MainThread]: Partial parsing: added file: dbt://macros\relations\create_intermediate.sql
+[0m17:10:44.719084 [debug] [MainThread]: Partial parsing: added file: dbt://macros\materializations\snapshots\snapshot.sql
+[0m17:10:44.719084 [debug] [MainThread]: Partial parsing: added file: dbt://macros\relations\schema.sql
+[0m17:10:44.720085 [debug] [MainThread]: Partial parsing: added file: dbt://macros\utils\array_construct.sql
+[0m17:10:44.720085 [debug] [MainThread]: Partial parsing: added file: dbt://macros\relations\create.sql
+[0m17:10:44.720085 [debug] [MainThread]: Partial parsing: added file: dbt://macros\materializations\models\incremental\incremental.sql
+[0m17:10:44.721089 [debug] [MainThread]: Partial parsing: added file: dbt://macros\relations\drop_backup.sql
+[0m17:10:44.721089 [debug] [MainThread]: Partial parsing: added file: dbt://macros\materializations\models\incremental\is_incremental.sql
+[0m17:10:44.722084 [debug] [MainThread]: Partial parsing: added file: dbt://macros\utils\safe_cast.sql
+[0m17:10:44.722084 [debug] [MainThread]: Partial parsing: added file: northwind_dw://models\warehouse\dim_employee.sql
+[0m17:10:44.722084 [debug] [MainThread]: Partial parsing: added file: dbt_duckdb://macros\flights.sql
+[0m17:10:44.723083 [debug] [MainThread]: Partial parsing: added file: dbt://macros\materializations\models\incremental\strategies.sql
+[0m17:10:44.723083 [debug] [MainThread]: Partial parsing: added file: dbt://macros\generic_test_sql\accepted_values.sql
+[0m17:10:44.723083 [debug] [MainThread]: Partial parsing: added file: dbt://macros\utils\cast.sql
+[0m17:10:44.724084 [debug] [MainThread]: Partial parsing: added file: dbt://macros\adapters\show.sql
+[0m17:10:44.724084 [debug] [MainThread]: Partial parsing: added file: dbt://macros\utils\data_types.sql
+[0m17:10:44.724084 [debug] [MainThread]: Partial parsing: added file: northwind_dw://models\staging\stg_customers.sql
+[0m17:10:44.725111 [debug] [MainThread]: Partial parsing: added file: dbt://macros\adapters\columns.sql
+[0m17:10:44.725111 [debug] [MainThread]: Partial parsing: added file: northwind_dw://models\staging\stg_suppliers.sql
+[0m17:10:44.725111 [debug] [MainThread]: Partial parsing: added file: dbt://macros\adapters\metadata.sql
+[0m17:10:44.726081 [debug] [MainThread]: Partial parsing: added file: dbt://macros\python_model\python.sql
+[0m17:10:44.726081 [debug] [MainThread]: Partial parsing: added file: northwind_dw://models\warehouse\dim_customer.sql
+[0m17:10:44.726081 [debug] [MainThread]: Partial parsing: added file: dbt://macros\utils\bool_or.sql
+[0m17:10:44.727080 [debug] [MainThread]: Partial parsing: added file: northwind_dw://models\warehouse\dim_product.sql
+[0m17:10:44.727080 [debug] [MainThread]: Partial parsing: added file: dbt://macros\adapters\persist_docs.sql
+[0m17:10:44.727080 [debug] [MainThread]: Partial parsing: added file: dbt://macros\relations\view\create.sql
+[0m17:10:44.728081 [debug] [MainThread]: Partial parsing: added file: northwind_dw://models\warehouse\dim_shipper.sql
+[0m17:10:44.728081 [debug] [MainThread]: Partial parsing: added file: dbt://macros\relations\replace.sql
+[0m17:10:44.728081 [debug] [MainThread]: Partial parsing: added file: dbt://macros\materializations\hooks.sql
+[0m17:10:44.729083 [debug] [MainThread]: Partial parsing: added file: dbt_duckdb://macros\utils\date.sql
+[0m17:10:44.730090 [debug] [MainThread]: Partial parsing: added file: northwind_dw://models\staging\stg_legacy_orders.sql
+[0m17:10:44.730090 [debug] [MainThread]: Partial parsing: added file: dbt://macros\utils\hash.sql
+[0m17:10:44.731085 [debug] [MainThread]: Partial parsing: added file: dbt://macros\relations\rename.sql
+[0m17:10:44.732085 [debug] [MainThread]: Partial parsing: added file: dbt://macros\get_custom_name\get_custom_alias.sql
+[0m17:10:44.733102 [debug] [MainThread]: Partial parsing: added file: dbt://macros\relations\table\drop.sql
+[0m17:10:44.733102 [debug] [MainThread]: Partial parsing: added file: northwind_dw://models\warehouse\dim_date.sql
+[0m17:10:44.734094 [debug] [MainThread]: Partial parsing: added file: dbt://macros\utils\dateadd.sql
+[0m17:10:44.735119 [debug] [MainThread]: Partial parsing: added file: dbt_duckdb://macros\materializations\incremental.sql
+[0m17:10:44.735119 [debug] [MainThread]: Partial parsing: added file: dbt_duckdb://macros\utils\normalize.sql
+[0m17:10:44.736117 [debug] [MainThread]: Partial parsing: added file: dbt://macros\materializations\snapshots\snapshot_merge.sql
+[0m17:10:44.736117 [debug] [MainThread]: Partial parsing: added file: dbt_duckdb://macros\materializations\hooks.sql
+[0m17:10:44.737095 [debug] [MainThread]: Partial parsing: added file: dbt://macros\utils\datediff.sql
+[0m17:10:44.738084 [debug] [MainThread]: Partial parsing: added file: dbt_duckdb://macros\catalog.sql
+[0m17:10:44.738084 [debug] [MainThread]: Partial parsing: added file: dbt://macros\materializations\tests\helpers.sql
+[0m17:10:44.739083 [debug] [MainThread]: Partial parsing: added file: dbt_duckdb://macros\utils\splitpart.sql
+[0m17:10:44.739083 [debug] [MainThread]: Partial parsing: added file: dbt://macros\relations\view\rename.sql
+[0m17:10:44.740109 [debug] [MainThread]: Partial parsing: added file: dbt://tests\generic\builtin.sql
+[0m17:10:44.741083 [debug] [MainThread]: Partial parsing: added file: dbt_duckdb://macros\utils\lastday.sql
+[0m17:10:44.741083 [debug] [MainThread]: Partial parsing: added file: northwind_dw://models\staging\stg_orders.sql
+[0m17:10:44.742092 [debug] [MainThread]: Partial parsing: added file: northwind_dw://models\staging\stg_products.sql
+[0m17:10:44.742092 [debug] [MainThread]: Partial parsing: added file: dbt://macros\utils\generate_series.sql
+[0m17:10:44.742092 [debug] [MainThread]: Partial parsing: added file: dbt://macros\materializations\snapshots\helpers.sql
+[0m17:10:44.743089 [debug] [MainThread]: Partial parsing: added file: dbt_duckdb://macros\utils\listagg.sql
+[0m17:10:44.744085 [debug] [MainThread]: Partial parsing: added file: northwind_dw://models\staging\stg_employees.sql
+[0m17:10:44.744085 [debug] [MainThread]: Partial parsing: added file: dbt://macros\relations\view\drop.sql
+[0m17:10:44.745087 [debug] [MainThread]: Partial parsing: added file: dbt://macros\materializations\functions\helpers.sql
+[0m17:10:44.746085 [debug] [MainThread]: Partial parsing: added file: dbt://macros\utils\except.sql
+[0m17:10:44.747084 [debug] [MainThread]: Partial parsing: added file: northwind_dw://models\staging\stg_shipper.sql
+[0m17:10:44.748109 [debug] [MainThread]: Partial parsing: added file: northwind_dw://models\warehouse\dim_sales.sql
+[0m17:10:44.749101 [debug] [MainThread]: Partial parsing: added file: dbt_duckdb://macros\materializations\incremental_strategy\merge.sql
+[0m17:10:44.749101 [debug] [MainThread]: Partial parsing: added file: dbt_duckdb://macros\utils\dateadd.sql
+[0m17:10:44.750085 [debug] [MainThread]: Partial parsing: added file: dbt://macros\relations\table\replace.sql
+[0m17:10:44.751085 [debug] [MainThread]: Partial parsing: added file: dbt://macros\materializations\configs.sql
+[0m17:10:44.752086 [debug] [MainThread]: Partial parsing: added file: dbt://macros\relations\create_backup.sql
+[0m17:10:44.752086 [debug] [MainThread]: Partial parsing: added file: dbt://macros\materializations\models\clone\clone.sql
+[0m17:10:44.753085 [debug] [MainThread]: Partial parsing: added file: dbt://macros\utils\date_trunc.sql
+[0m17:10:44.753085 [debug] [MainThread]: Partial parsing: added file: dbt_duckdb://macros\utils\datediff.sql
+[0m17:10:44.754088 [debug] [MainThread]: Partial parsing: added file: dbt://macros\utils\any_value.sql
+[0m17:10:44.754088 [debug] [MainThread]: Partial parsing: added file: dbt://macros\utils\literal.sql
+[0m17:10:44.754088 [debug] [MainThread]: Partial parsing: added file: dbt://macros\utils\length.sql
+[0m17:10:44.755085 [debug] [MainThread]: Partial parsing: added file: dbt://macros\relations\materialized_view\create.sql
+[0m17:10:44.756084 [debug] [MainThread]: Partial parsing: added file: dbt_duckdb://macros\materializations\incremental_strategy\merge_defaults.sql
+[0m17:10:44.757086 [debug] [MainThread]: Partial parsing: added file: dbt://macros\unit_test_sql\get_fixture_sql.sql
+[0m17:10:44.757086 [debug] [MainThread]: Partial parsing: added file: dbt_duckdb://macros\materializations\incremental_strategy\validation_helper.sql
+[0m17:10:44.758085 [debug] [MainThread]: Partial parsing: added file: dbt://macros\adapters\timestamps.sql
+[0m17:10:44.758085 [debug] [MainThread]: Partial parsing: added file: dbt://macros\relations\table\create.sql
+[0m17:10:44.759084 [debug] [MainThread]: Partial parsing: added file: dbt://macros\adapters\freshness.sql
+[0m17:10:44.759084 [debug] [MainThread]: Partial parsing: added file: dbt://macros\adapters\schema.sql
+[0m17:10:44.759084 [debug] [MainThread]: Partial parsing: added file: dbt_duckdb://macros\utils\upstream.sql
+[0m17:10:44.760092 [debug] [MainThread]: Partial parsing: added file: dbt://macros\utils\date_spine.sql
+[0m17:10:44.760092 [debug] [MainThread]: Partial parsing: added file: dbt_duckdb://macros\adapters.sql
+[0m17:10:44.760092 [debug] [MainThread]: Partial parsing: added file: dbt://macros\get_custom_name\get_custom_database.sql
+[0m17:10:44.761086 [debug] [MainThread]: Partial parsing: added file: dbt://macros\relations\materialized_view\replace.sql
+[0m17:10:44.761086 [debug] [MainThread]: Partial parsing: added file: dbt_duckdb://macros\utils\external_location.sql
+[0m17:10:44.761086 [debug] [MainThread]: Partial parsing: added file: dbt://macros\generic_test_sql\unique.sql
+[0m17:10:44.762086 [debug] [MainThread]: Partial parsing: added file: dbt_duckdb://macros\seed.sql
+[0m17:10:44.762086 [debug] [MainThread]: Partial parsing: added file: dbt://macros\utils\intersect.sql
+[0m17:10:44.762086 [debug] [MainThread]: Partial parsing: added file: dbt://macros\utils\array_append.sql
+[0m17:10:44.763086 [debug] [MainThread]: Partial parsing: added file: dbt://macros\adapters\validate_sql.sql
+[0m17:10:44.764083 [debug] [MainThread]: Partial parsing: added file: dbt://macros\utils\cast_bool_to_text.sql
+[0m17:10:44.764083 [debug] [MainThread]: Partial parsing: added file: dbt://macros\generic_test_sql\not_null.sql
+[0m17:10:44.764083 [debug] [MainThread]: Partial parsing: added file: dbt://macros\get_custom_name\get_custom_schema.sql
+[0m17:10:44.765085 [debug] [MainThread]: Partial parsing: added file: dbt://macros\get_custom_name\get_latest_version_pointer_alias.sql
+[0m17:10:44.765085 [debug] [MainThread]: Partial parsing: added file: dbt://macros\materializations\seeds\seed.sql
+[0m17:10:44.765085 [debug] [MainThread]: Partial parsing: added file: dbt_duckdb://macros\materializations\incremental_strategy\delete_insert.sql
+[0m17:10:44.766085 [debug] [MainThread]: Partial parsing: added file: dbt://docs\overview.md
+[0m17:10:44.766085 [debug] [MainThread]: Partial parsing: added file: dbt://macros\relations\materialized_view\rename.sql
+[0m17:10:44.766085 [debug] [MainThread]: Partial parsing: added file: dbt_duckdb://macros\snapshot_helper.sql
+[0m17:10:44.767118 [debug] [MainThread]: Partial parsing: added file: dbt_duckdb://macros\materializations\incremental_strategy\microbatch.sql
+[0m17:10:44.767118 [debug] [MainThread]: Partial parsing: added file: dbt://macros\materializations\models\incremental\on_schema_change.sql
+[0m17:10:44.767118 [debug] [MainThread]: Partial parsing: added file: dbt://macros\utils\listagg.sql
+[0m17:10:44.768083 [debug] [MainThread]: Partial parsing: added file: dbt_duckdb://macros\materializations\external.sql
+[0m17:10:44.768083 [debug] [MainThread]: Partial parsing: added file: dbt://macros\utils\array_concat.sql
+[0m17:10:44.768083 [debug] [MainThread]: Partial parsing: added file: dbt://macros\utils\right.sql
+[0m17:10:44.769083 [debug] [MainThread]: Partial parsing: added file: dbt://macros\utils\last_day.sql
+[0m17:10:44.769083 [debug] [MainThread]: Partial parsing: added file: dbt_duckdb://macros\columns.sql
+[0m17:10:44.769083 [debug] [MainThread]: Partial parsing: added file: dbt://macros\utils\equals.sql
+[0m17:10:44.770145 [debug] [MainThread]: Partial parsing: added file: dbt://macros\materializations\seeds\helpers.sql
+[0m17:10:44.770145 [debug] [MainThread]: Partial parsing: added file: dbt_duckdb://macros\materializations\table.sql
+[0m17:10:44.770145 [debug] [MainThread]: Partial parsing: added file: dbt://macros\materializations\models\table.sql
+[0m17:10:44.771083 [debug] [MainThread]: Partial parsing: added file: dbt://macros\materializations\snapshots\strategies.sql
+[0m17:10:44.771083 [debug] [MainThread]: Partial parsing: added file: dbt_duckdb://macros\materializations\incremental_strategy\merge_config_validation.sql
+[0m17:10:44.772115 [debug] [MainThread]: Partial parsing: added file: dbt://macros\materializations\tests\test.sql
+[0m17:10:44.772115 [debug] [MainThread]: Partial parsing: added file: dbt://macros\materializations\tests\unit.sql
+[0m17:10:44.772115 [debug] [MainThread]: Partial parsing: added file: dbt://macros\utils\replace.sql
+[0m17:10:44.773083 [debug] [MainThread]: Partial parsing: added file: dbt://macros\adapters\runtime.sql
+[0m17:10:44.773083 [debug] [MainThread]: Partial parsing: added file: dbt://macros\materializations\functions\scalar.sql
+[0m17:10:44.774082 [debug] [MainThread]: Partial parsing: added file: dbt://macros\relations\materialized_view\alter.sql
+[0m17:10:44.774082 [debug] [MainThread]: Partial parsing: added file: dbt://macros\relations\materialized_view\refresh.sql
+[0m17:10:44.775084 [debug] [MainThread]: Partial parsing: added file: dbt://macros\utils\split_part.sql
+[0m17:10:44.775084 [debug] [MainThread]: Partial parsing: added file: dbt_duckdb://macros\materializations\table_function.sql
+[0m17:10:44.775084 [debug] [MainThread]: Partial parsing: added file: dbt://macros\adapters\relation.sql
+[0m17:10:44.776090 [debug] [MainThread]: Partial parsing: added file: dbt://macros\materializations\models\clone\create_or_replace_clone.sql
+[0m17:10:44.776090 [debug] [MainThread]: Partial parsing: added file: dbt://macros\relations\table\rename.sql
+[0m17:10:44.777084 [debug] [MainThread]: Partial parsing: added file: dbt_duckdb://macros\persist_docs.sql
+[0m17:10:44.777084 [debug] [MainThread]: Partial parsing: added file: dbt://macros\utils\escape_single_quotes.sql
+[0m17:10:44.777084 [debug] [MainThread]: Partial parsing: added file: dbt://macros\materializations\functions\function.sql
+[0m17:10:44.778085 [debug] [MainThread]: Partial parsing: added file: dbt://macros\utils\position.sql
+[0m17:10:44.778085 [debug] [MainThread]: Partial parsing: added file: dbt_duckdb://macros\utils\any_value.sql
+[0m17:10:44.778085 [debug] [MainThread]: Partial parsing: added file: dbt://macros\materializations\models\view.sql
+[0m17:10:44.779084 [debug] [MainThread]: Partial parsing: added file: dbt://macros\utils\concat.sql
+[0m17:10:44.780083 [debug] [MainThread]: Partial parsing: added file: dbt://macros\relations\materialized_view\drop.sql
+[0m17:10:44.780083 [debug] [MainThread]: Partial parsing: added file: northwind_dw://models\warehouse\_warehouse.yml
+[0m17:10:44.781083 [debug] [MainThread]: Partial parsing: added file: dbt://macros\relations\view\replace.sql
+[0m17:10:44.781083 [debug] [MainThread]: Partial parsing: added file: dbt://macros\relations\drop.sql
+[0m17:10:44.781083 [debug] [MainThread]: Partial parsing: added file: dbt://macros\materializations\models\clone\can_clone_table.sql
+[0m17:10:44.782122 [debug] [MainThread]: Partial parsing: added file: northwind_dw://models\staging\sources.yml
+[0m17:10:44.782122 [debug] [MainThread]: Partial parsing: added file: dbt://macros\relations\rename_intermediate.sql
+[0m17:10:44.782122 [debug] [MainThread]: Partial parsing: added file: dbt://macros\adapters\apply_grants.sql
+[0m17:10:44.783083 [debug] [MainThread]: Partial parsing: added file: dbt://macros\materializations\tests\where_subquery.sql
+[0m17:10:44.783083 [debug] [MainThread]: Partial parsing: added file: dbt://macros\relations\column\columns_spec_ddl.sql
+[0m17:10:44.783083 [debug] [MainThread]: Partial parsing: added file: dbt://macros\etc\statement.sql
+[0m17:10:44.784105 [debug] [MainThread]: Partial parsing: added file: dbt://macros\materializations\functions\aggregate.sql
+[0m17:10:44.784105 [debug] [MainThread]: Partial parsing: added file: dbt://macros\adapters\indexes.sql
+[0m17:10:44.785086 [debug] [MainThread]: Partial parsing: added file: dbt://macros\materializations\models\incremental\merge.sql
+[0m17:10:44.785086 [debug] [MainThread]: Partial parsing: added file: dbt://macros\materializations\models\materialized_view.sql
+[0m17:10:44.785086 [debug] [MainThread]: Partial parsing: added file: dbt://macros\generic_test_sql\relationships.sql
+[0m17:10:44.786086 [info ] [MainThread]: Unable to do partial parsing because an error occurred. Switching to full reparse.
+[0m17:10:44.790084 [debug] [MainThread]: Partial parsing exception processing file northwind_dw://models/warehouse/_warehouse.yml
+[0m17:10:44.790084 [debug] [MainThread]: PP exception info: {'code': 'del self.saved_manifest.disabled[unique_id][index]', 'location': 'line 281 in delete_disabled', 'exception': "UnboundLocalError: cannot access local variable 'index' where it is not associated with a value", 'traceback': 'Traceback (most recent call last):\n  File "C:\\Users\\Kimshin\\Documents\\Github\\phinyanat_saivaw_683020056-5\\.venv\\Lib\\site-packages\\dbt\\parser\\manifest.py", line 637, in safe_update_project_parser_files_partially\n    project_parser_files = self.partial_parser.get_parsing_files()\n                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "C:\\Users\\Kimshin\\Documents\\Github\\phinyanat_saivaw_683020056-5\\.venv\\Lib\\site-packages\\dbt\\parser\\partial.py", line 199, in get_parsing_files\n    self.delete_schema_file(file_id)\n  File "C:\\Users\\Kimshin\\Documents\\Github\\phinyanat_saivaw_683020056-5\\.venv\\Lib\\site-packages\\dbt\\parser\\partial.py", line 787, in delete_schema_file\n    self.handle_schema_file_changes(saved_schema_file, saved_yaml_dict, new_yaml_dict)\n  File "C:\\Users\\Kimshin\\Documents\\Github\\phinyanat_saivaw_683020056-5\\.venv\\Lib\\site-packages\\dbt\\parser\\partial.py", line 813, in handle_schema_file_changes\n    self.delete_schema_mssa_links(schema_file, dict_key, elem)\n  File "C:\\Users\\Kimshin\\Documents\\Github\\phinyanat_saivaw_683020056-5\\.venv\\Lib\\site-packages\\dbt\\parser\\partial.py", line 981, in delete_schema_mssa_links\n    self._delete_schema_mssa_links(schema_file, dict_key, elem, elem_unique_ids)\n  File "C:\\Users\\Kimshin\\Documents\\Github\\phinyanat_saivaw_683020056-5\\.venv\\Lib\\site-packages\\dbt\\parser\\partial.py", line 1034, in _delete_schema_mssa_links\n    self.remove_tests(schema_file, dict_key, elem["name"])\n  File "C:\\Users\\Kimshin\\Documents\\Github\\phinyanat_saivaw_683020056-5\\.venv\\Lib\\site-packages\\dbt\\parser\\partial.py", line 1054, in remove_tests\n    self.delete_disabled(test_unique_id, schema_file.file_id)\n  File "C:\\Users\\Kimshin\\Documents\\Github\\phinyanat_saivaw_683020056-5\\.venv\\Lib\\site-packages\\dbt\\parser\\partial.py", line 281, in delete_disabled\n    del self.saved_manifest.disabled[unique_id][index]\n                                                ^^^^^\nUnboundLocalError: cannot access local variable \'index\' where it is not associated with a value\n', 'parse_file_type': 'schema'}
+[0m17:10:44.791085 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': 'bdfaf7e2-0ee4-48ce-81a7-2aad02b2c7fb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D3E555A7E0>]}
+[0m17:10:46.412418 [warn ] [MainThread]: [[33mWARNING[0m]: Did not find matching node for patch with name 'fact_sales' in the 'models' section of file 'models\warehouse\_warehouse.yml'
+[0m17:10:46.721759 [warn ] [MainThread]: [[33mWARNING[0m]: Test 'test.northwind_dw.not_null_fact_sales_order_date_key.2cdaa7dc71' (models\warehouse\_warehouse.yml) depends on a node named 'fact_sales' in package '' which was not found
+[0m17:10:46.722713 [warn ] [MainThread]: [[33mWARNING[0m]: Test 'test.northwind_dw.relationships_fact_sales_order_date_key__date_key__ref_dim_date_.6d3d124a42' (models\warehouse\_warehouse.yml) depends on a node named 'fact_sales' in package '' which was not found
+[0m17:10:46.723713 [warn ] [MainThread]: [[33mWARNING[0m]: Test 'test.northwind_dw.not_null_fact_sales_customer_key.c5a1d049ac' (models\warehouse\_warehouse.yml) depends on a node named 'fact_sales' in package '' which was not found
+[0m17:10:46.725713 [warn ] [MainThread]: [[33mWARNING[0m]: Test 'test.northwind_dw.relationships_fact_sales_customer_key__customer_key__ref_dim_customer_.b73e463cef' (models\warehouse\_warehouse.yml) depends on a node named 'fact_sales' in package '' which was not found
+[0m17:10:46.726806 [warn ] [MainThread]: [[33mWARNING[0m]: Test 'test.northwind_dw.not_null_fact_sales_employee_key.67312a4e5d' (models\warehouse\_warehouse.yml) depends on a node named 'fact_sales' in package '' which was not found
+[0m17:10:46.727715 [warn ] [MainThread]: [[33mWARNING[0m]: Test 'test.northwind_dw.relationships_fact_sales_employee_key__employee_key__ref_dim_employee_.4218486a17' (models\warehouse\_warehouse.yml) depends on a node named 'fact_sales' in package '' which was not found
+[0m17:10:46.728716 [warn ] [MainThread]: [[33mWARNING[0m]: Test 'test.northwind_dw.not_null_fact_sales_product_key.e4fd332b98' (models\warehouse\_warehouse.yml) depends on a node named 'fact_sales' in package '' which was not found
+[0m17:10:46.730712 [warn ] [MainThread]: [[33mWARNING[0m]: Test 'test.northwind_dw.relationships_fact_sales_product_key__product_key__ref_dim_product_.57403d5946' (models\warehouse\_warehouse.yml) depends on a node named 'fact_sales' in package '' which was not found
+[0m17:10:46.731714 [warn ] [MainThread]: [[33mWARNING[0m]: Test 'test.northwind_dw.not_null_fact_sales_shipper_key.82b85ab4ec' (models\warehouse\_warehouse.yml) depends on a node named 'fact_sales' in package '' which was not found
+[0m17:10:46.732717 [warn ] [MainThread]: [[33mWARNING[0m]: Test 'test.northwind_dw.relationships_fact_sales_shipper_key__shipper_key__ref_dim_shipper_.1f21814c4f' (models\warehouse\_warehouse.yml) depends on a node named 'fact_sales' in package '' which was not found
+[0m17:10:46.733714 [warn ] [MainThread]: [[33mWARNING[0m]: Test 'test.northwind_dw.not_null_fact_sales_source_system.44278bbe60' (models\warehouse\_warehouse.yml) depends on a node named 'fact_sales' in package '' which was not found
+[0m17:10:46.734713 [warn ] [MainThread]: [[33mWARNING[0m]: Test 'test.northwind_dw.accepted_values_fact_sales_source_system__current__legacy.9bc3ebac45' (models\warehouse\_warehouse.yml) depends on a node named 'fact_sales' in package '' which was not found
+[0m17:10:46.856827 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'bdfaf7e2-0ee4-48ce-81a7-2aad02b2c7fb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D3E61D31A0>]}
+[0m17:10:46.861831 [info ] [MainThread]: Performance info: C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\target\perf_info.json
+[0m17:10:46.997981 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\target\manifest.json
+[0m17:10:47.001998 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\target\semantic_manifest.json
+[0m17:10:47.028990 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\target\osi_document.json
+[0m17:10:47.031009 [debug] [MainThread]: Command `dbt parse` succeeded at 17:10:47.030007 after 3.78 seconds
+[0m17:10:47.031009 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D3E532BA40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D3E38C26F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D3E38C3590>]}
+[0m17:10:47.032008 [debug] [MainThread]: Flushing usage events
+[0m17:10:48.024836 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000229205673E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002291E600170>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022920D250A0>]}
+
+
+============================== 17:10:48.032289 | b6d03ba6-a310-4b3d-ae5b-5c169dba5d89 ==============================
+[0m17:10:48.032289 [info ] [MainThread]: Running with dbt=1.12.7
+[0m17:10:48.033288 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'version_check': 'True', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Kimshin\\Documents\\Github\\phinyanat_saivaw_683020056-5', 'use_colors': 'True', 'hints_enabled': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'invocation_command': 'dbt run', 'log_path': 'C:\\Users\\Kimshin\\Documents\\Github\\phinyanat_saivaw_683020056-5\\logs'}
+[0m17:10:48.531278 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m17:10:48.733129 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'b6d03ba6-a310-4b3d-ae5b-5c169dba5d89', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022922DB6DB0>]}
+[0m17:10:48.857277 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'b6d03ba6-a310-4b3d-ae5b-5c169dba5d89', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000229230C0560>]}
+[0m17:10:48.862269 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m17:10:49.271445 [debug] [MainThread]: checksum: b0a56782480c7b64fd2304136f201a92265791ea20411a573454b046b3210e26, vars: {}, profile: northwind_dw, target: dev, version: 1.12.7
+[0m17:10:49.272446 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+'charmap' codec can't decode byte 0x81 in position 73: character maps to <undefined>
+[0m17:10:49.275450 [error] [MainThread]: Traceback (most recent call last):
+  File "C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\.venv\Lib\site-packages\dbt\cli\requires.py", line 198, in wrapper
+    result, success = func(*args, **kwargs)
+                      ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\.venv\Lib\site-packages\dbt\cli\requires.py", line 144, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\.venv\Lib\site-packages\dbt\cli\requires.py", line 295, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\.venv\Lib\site-packages\dbt\cli\requires.py", line 340, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\.venv\Lib\site-packages\dbt\cli\requires.py", line 387, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\.venv\Lib\site-packages\dbt\cli\requires.py", line 403, in wrapper
+    setup_manifest(ctx, write=write, write_perf_info=write_perf_info)
+  File "C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\.venv\Lib\site-packages\dbt\cli\requires.py", line 478, in setup_manifest
+    ctx.obj["manifest"] = parse_manifest(
+                          ^^^^^^^^^^^^^^^
+  File "C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\.venv\Lib\site-packages\dbt\parser\manifest.py", line 2671, in parse_manifest
+    manifest = ManifestLoader.get_full_manifest(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\.venv\Lib\site-packages\dbt\parser\manifest.py", line 353, in get_full_manifest
+    loader = cls(
+             ^^^^
+  File "C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\.venv\Lib\site-packages\dbt\parser\manifest.py", line 304, in __init__
+    self.manifest.state_check = self.build_manifest_state_check()
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\.venv\Lib\site-packages\dbt\parser\manifest.py", line 1210, in build_manifest_state_check
+    project_hashes[name] = FileHash.from_contents(fp.read())
+                                                  ^^^^^^^^^
+  File "C:\Users\Kimshin\AppData\Local\Programs\Python\Python312\Lib\encodings\cp874.py", line 23, in decode
+    return codecs.charmap_decode(input,self.errors,decoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeDecodeError: 'charmap' codec can't decode byte 0x81 in position 73: character maps to <undefined>
+
+[0m17:10:49.277459 [debug] [MainThread]: Command `dbt run` failed at 17:10:49.277459 after 1.51 seconds
+[0m17:10:49.278447 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000229209FD4C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022922CD6BD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022923179760>]}
+[0m17:10:49.278447 [debug] [MainThread]: Flushing usage events
+[0m17:10:50.826958 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m17:11:56.827185 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002534E417CB0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000253503CA6F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002534E417560>]}
+
+
+============================== 17:11:56.832186 | e0416eaf-3a80-4670-b18e-9e5deb06da85 ==============================
+[0m17:11:56.832186 [info ] [MainThread]: Running with dbt=1.12.7
+[0m17:11:56.833188 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'static_parser': 'True', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Kimshin\\Documents\\Github\\phinyanat_saivaw_683020056-5', 'invocation_command': 'dbt run --select stg_cudtomers', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'C:\\Users\\Kimshin\\Documents\\Github\\phinyanat_saivaw_683020056-5\\logs'}
+[0m17:11:57.300408 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'e0416eaf-3a80-4670-b18e-9e5deb06da85', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002535249A2A0>]}
+[0m17:11:57.389412 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'e0416eaf-3a80-4670-b18e-9e5deb06da85', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000253527B80E0>]}
+[0m17:11:57.393420 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m17:11:57.689408 [debug] [MainThread]: checksum: b0a56782480c7b64fd2304136f201a92265791ea20411a573454b046b3210e26, vars: {}, profile: northwind_dw, target: dev, version: 1.12.7
+[0m17:11:57.690412 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+'charmap' codec can't decode byte 0x81 in position 73: character maps to <undefined>
+[0m17:11:57.693410 [error] [MainThread]: Traceback (most recent call last):
+  File "C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\.venv\Lib\site-packages\dbt\cli\requires.py", line 198, in wrapper
+    result, success = func(*args, **kwargs)
+                      ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\.venv\Lib\site-packages\dbt\cli\requires.py", line 144, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\.venv\Lib\site-packages\dbt\cli\requires.py", line 295, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\.venv\Lib\site-packages\dbt\cli\requires.py", line 340, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\.venv\Lib\site-packages\dbt\cli\requires.py", line 387, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\.venv\Lib\site-packages\dbt\cli\requires.py", line 403, in wrapper
+    setup_manifest(ctx, write=write, write_perf_info=write_perf_info)
+  File "C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\.venv\Lib\site-packages\dbt\cli\requires.py", line 478, in setup_manifest
+    ctx.obj["manifest"] = parse_manifest(
+                          ^^^^^^^^^^^^^^^
+  File "C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\.venv\Lib\site-packages\dbt\parser\manifest.py", line 2671, in parse_manifest
+    manifest = ManifestLoader.get_full_manifest(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\.venv\Lib\site-packages\dbt\parser\manifest.py", line 353, in get_full_manifest
+    loader = cls(
+             ^^^^
+  File "C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\.venv\Lib\site-packages\dbt\parser\manifest.py", line 304, in __init__
+    self.manifest.state_check = self.build_manifest_state_check()
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\.venv\Lib\site-packages\dbt\parser\manifest.py", line 1210, in build_manifest_state_check
+    project_hashes[name] = FileHash.from_contents(fp.read())
+                                                  ^^^^^^^^^
+  File "C:\Users\Kimshin\AppData\Local\Programs\Python\Python312\Lib\encodings\cp874.py", line 23, in decode
+    return codecs.charmap_decode(input,self.errors,decoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeDecodeError: 'charmap' codec can't decode byte 0x81 in position 73: character maps to <undefined>
+
+[0m17:11:57.694409 [debug] [MainThread]: Command `dbt run` failed at 17:11:57.694409 after 1.09 seconds
+[0m17:11:57.695412 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002534DBEF920>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000253524981A0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000253526615B0>]}
+[0m17:11:57.695412 [debug] [MainThread]: Flushing usage events
+[0m17:11:59.310368 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m17:12:30.395724 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002C3EFCA7B00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002C3EFCA7B90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002C3EF608860>]}
+
+
+============================== 17:12:30.400719 | eea55158-1bd5-48f4-9109-f889c5923545 ==============================
+[0m17:12:30.400719 [info ] [MainThread]: Running with dbt=1.12.7
+[0m17:12:30.401737 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'version_check': 'True', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Kimshin\\Documents\\Github\\phinyanat_saivaw_683020056-5', 'use_colors': 'True', 'hints_enabled': 'True', 'invocation_command': 'dbt run --select stg_cudtomers', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'C:\\Users\\Kimshin\\Documents\\Github\\phinyanat_saivaw_683020056-5\\logs'}
+[0m17:12:30.942563 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'eea55158-1bd5-48f4-9109-f889c5923545', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002C3F20FA5A0>]}
+[0m17:12:31.036799 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'eea55158-1bd5-48f4-9109-f889c5923545', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002C3F2429310>]}
+[0m17:12:31.039796 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m17:12:31.318142 [debug] [MainThread]: checksum: b0a56782480c7b64fd2304136f201a92265791ea20411a573454b046b3210e26, vars: {}, profile: northwind_dw, target: dev, version: 1.12.7
+[0m17:12:31.319141 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+'charmap' codec can't decode byte 0x81 in position 73: character maps to <undefined>
+[0m17:12:31.321160 [error] [MainThread]: Traceback (most recent call last):
+  File "C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\.venv\Lib\site-packages\dbt\cli\requires.py", line 198, in wrapper
+    result, success = func(*args, **kwargs)
+                      ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\.venv\Lib\site-packages\dbt\cli\requires.py", line 144, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\.venv\Lib\site-packages\dbt\cli\requires.py", line 295, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\.venv\Lib\site-packages\dbt\cli\requires.py", line 340, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\.venv\Lib\site-packages\dbt\cli\requires.py", line 387, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\.venv\Lib\site-packages\dbt\cli\requires.py", line 403, in wrapper
+    setup_manifest(ctx, write=write, write_perf_info=write_perf_info)
+  File "C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\.venv\Lib\site-packages\dbt\cli\requires.py", line 478, in setup_manifest
+    ctx.obj["manifest"] = parse_manifest(
+                          ^^^^^^^^^^^^^^^
+  File "C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\.venv\Lib\site-packages\dbt\parser\manifest.py", line 2671, in parse_manifest
+    manifest = ManifestLoader.get_full_manifest(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\.venv\Lib\site-packages\dbt\parser\manifest.py", line 353, in get_full_manifest
+    loader = cls(
+             ^^^^
+  File "C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\.venv\Lib\site-packages\dbt\parser\manifest.py", line 304, in __init__
+    self.manifest.state_check = self.build_manifest_state_check()
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\.venv\Lib\site-packages\dbt\parser\manifest.py", line 1210, in build_manifest_state_check
+    project_hashes[name] = FileHash.from_contents(fp.read())
+                                                  ^^^^^^^^^
+  File "C:\Users\Kimshin\AppData\Local\Programs\Python\Python312\Lib\encodings\cp874.py", line 23, in decode
+    return codecs.charmap_decode(input,self.errors,decoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeDecodeError: 'charmap' codec can't decode byte 0x81 in position 73: character maps to <undefined>
+
+[0m17:12:31.323140 [debug] [MainThread]: Command `dbt run` failed at 17:12:31.322138 after 1.13 seconds
+[0m17:12:31.323140 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002C3F00982C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002C3F20F9F40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002C3F257AFC0>]}
+[0m17:12:31.324141 [debug] [MainThread]: Flushing usage events
+[0m17:12:33.227951 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m17:13:51.630146 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019CE03D3BC0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019CDEA557C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019CDE81FAD0>]}
+
+
+============================== 17:13:51.637148 | 61469505-e587-4c5b-9023-5b1ca76a9378 ==============================
+[0m17:13:51.637148 [info ] [MainThread]: Running with dbt=1.12.7
+[0m17:13:51.638148 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'maximum_seed_size_mib': '1', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\Kimshin\\Documents\\Github\\phinyanat_saivaw_683020056-5', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt run --select stg_customers', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'C:\\Users\\Kimshin\\Documents\\Github\\phinyanat_saivaw_683020056-5\\logs'}
+[0m17:13:52.174941 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '61469505-e587-4c5b-9023-5b1ca76a9378', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019CE087FB30>]}
+[0m17:13:52.274948 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '61469505-e587-4c5b-9023-5b1ca76a9378', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019CE0A4D0A0>]}
+[0m17:13:52.279924 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m17:13:52.617092 [debug] [MainThread]: checksum: b0a56782480c7b64fd2304136f201a92265791ea20411a573454b046b3210e26, vars: {}, profile: northwind_dw, target: dev, version: 1.12.7
+[0m17:13:52.842316 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m17:13:52.843314 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m17:13:52.843314 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m17:13:52.858327 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '61469505-e587-4c5b-9023-5b1ca76a9378', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019CE0B38DA0>]}
+[0m17:13:53.061702 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\target\manifest.json
+[0m17:13:53.065702 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\target\semantic_manifest.json
+[0m17:13:53.094166 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\target\osi_document.json
+[0m17:13:53.126825 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '61469505-e587-4c5b-9023-5b1ca76a9378', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019CE0E380B0>]}
+[0m17:13:53.126825 [info ] [MainThread]: Found 15 models, 20 data tests, 9 sources, 512 macros
+[0m17:13:53.127823 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '61469505-e587-4c5b-9023-5b1ca76a9378', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019CE0CF8860>]}
+[0m17:13:53.131829 [info ] [MainThread]: 
+[0m17:13:53.131829 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m17:13:53.132829 [info ] [MainThread]: 
+[0m17:13:53.134828 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m17:13:53.136828 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_northwind_dw'
+[0m17:13:53.235352 [debug] [ThreadPool]: Using duckdb connection "list_northwind_dw"
+[0m17:13:53.236349 [debug] [ThreadPool]: On list_northwind_dw: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "connection_name": "list_northwind_dw"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"northwind_dw"'
+    
+  
+  
+[0m17:13:53.237387 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m17:13:53.295348 [debug] [ThreadPool]: SQL status: OK in 0.058 seconds
+[0m17:13:53.297367 [debug] [ThreadPool]: On list_northwind_dw: Close
+[0m17:13:53.298350 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_northwind_dw, now create_northwind_dw_main_staging)
+[0m17:13:53.299350 [debug] [ThreadPool]: Creating schema "database: "northwind_dw"
+schema: "main_staging"
+"
+[0m17:13:53.309388 [debug] [ThreadPool]: Using duckdb connection "create_northwind_dw_main_staging"
+[0m17:13:53.310347 [debug] [ThreadPool]: On create_northwind_dw_main_staging: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "connection_name": "create_northwind_dw_main_staging"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='northwind_dw'
+        and type != 'duckdb'
+    
+  
+[0m17:13:53.310347 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m17:13:53.314348 [debug] [ThreadPool]: SQL status: OK in 0.004 seconds
+[0m17:13:53.316349 [debug] [ThreadPool]: Using duckdb connection "create_northwind_dw_main_staging"
+[0m17:13:53.317402 [debug] [ThreadPool]: On create_northwind_dw_main_staging: BEGIN
+[0m17:13:53.318348 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m17:13:53.318348 [debug] [ThreadPool]: Using duckdb connection "create_northwind_dw_main_staging"
+[0m17:13:53.318348 [debug] [ThreadPool]: On create_northwind_dw_main_staging: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "connection_name": "create_northwind_dw_main_staging"} */
+
+    
+    
+        create schema if not exists "northwind_dw"."main_staging"
+    
+[0m17:13:53.319349 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m17:13:53.321419 [debug] [ThreadPool]: On create_northwind_dw_main_staging: COMMIT
+[0m17:13:53.321419 [debug] [ThreadPool]: Using duckdb connection "create_northwind_dw_main_staging"
+[0m17:13:53.321419 [debug] [ThreadPool]: On create_northwind_dw_main_staging: COMMIT
+[0m17:13:53.323349 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m17:13:53.324348 [debug] [ThreadPool]: On create_northwind_dw_main_staging: Close
+[0m17:13:53.331346 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_northwind_dw_main_warehouse'
+[0m17:13:53.338350 [debug] [ThreadPool]: Using duckdb connection "list_northwind_dw_main_warehouse"
+[0m17:13:53.339353 [debug] [ThreadPool]: On list_northwind_dw_main_warehouse: BEGIN
+[0m17:13:53.339353 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m17:13:53.340348 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m17:13:53.340348 [debug] [ThreadPool]: Using duckdb connection "list_northwind_dw_main_warehouse"
+[0m17:13:53.341348 [debug] [ThreadPool]: On list_northwind_dw_main_warehouse: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "connection_name": "list_northwind_dw_main_warehouse"} */
+select
+      'northwind_dw' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main_warehouse'
+    and lower(table_catalog) = 'northwind_dw'
+  
+[0m17:13:53.367349 [debug] [ThreadPool]: SQL status: OK in 0.025 seconds
+[0m17:13:53.370348 [debug] [ThreadPool]: On list_northwind_dw_main_warehouse: ROLLBACK
+[0m17:13:53.371352 [debug] [ThreadPool]: On list_northwind_dw_main_warehouse: Close
+[0m17:13:53.372351 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_northwind_dw_main_warehouse, now list_northwind_dw_main_staging)
+[0m17:13:53.373397 [debug] [ThreadPool]: Using duckdb connection "list_northwind_dw_main_staging"
+[0m17:13:53.375350 [debug] [ThreadPool]: On list_northwind_dw_main_staging: BEGIN
+[0m17:13:53.375350 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m17:13:53.376374 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m17:13:53.377348 [debug] [ThreadPool]: Using duckdb connection "list_northwind_dw_main_staging"
+[0m17:13:53.377348 [debug] [ThreadPool]: On list_northwind_dw_main_staging: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "connection_name": "list_northwind_dw_main_staging"} */
+select
+      'northwind_dw' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main_staging'
+    and lower(table_catalog) = 'northwind_dw'
+  
+[0m17:13:53.382387 [debug] [ThreadPool]: SQL status: OK in 0.005 seconds
+[0m17:13:53.384350 [debug] [ThreadPool]: On list_northwind_dw_main_staging: ROLLBACK
+[0m17:13:53.385350 [debug] [ThreadPool]: On list_northwind_dw_main_staging: Close
+[0m17:13:53.387356 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '61469505-e587-4c5b-9023-5b1ca76a9378', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019CE087FD70>]}
+[0m17:13:53.388382 [debug] [MainThread]: Using duckdb connection "master"
+[0m17:13:53.388382 [debug] [MainThread]: On master: BEGIN
+[0m17:13:53.389347 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m17:13:53.390351 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m17:13:53.390351 [debug] [MainThread]: On master: COMMIT
+[0m17:13:53.391404 [debug] [MainThread]: Using duckdb connection "master"
+[0m17:13:53.391404 [debug] [MainThread]: On master: COMMIT
+[0m17:13:53.392348 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m17:13:53.392348 [debug] [MainThread]: On master: Close
+[0m17:13:53.402353 [debug] [Thread-1 (]: Began running node model.northwind_dw.stg_customers
+[0m17:13:53.403352 [info ] [Thread-1 (]: 1 of 1 START sql view model main_staging.stg_customers ......................... [RUN]
+[0m17:13:53.403352 [debug] [Thread-1 (]: Acquiring new duckdb connection 'model.northwind_dw.stg_customers'
+[0m17:13:53.405359 [debug] [Thread-1 (]: Began compiling node model.northwind_dw.stg_customers
+[0m17:13:53.413350 [debug] [Thread-1 (]: Writing injected SQL for node "model.northwind_dw.stg_customers"
+[0m17:13:53.415348 [debug] [Thread-1 (]: Began executing node model.northwind_dw.stg_customers
+[0m17:13:53.416349 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_customers"
+[0m17:13:53.417425 [debug] [Thread-1 (]: On model.northwind_dw.stg_customers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "model.northwind_dw.stg_customers"} */
+select database_name, type from duckdb_databases()
+[0m17:13:53.417425 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m17:13:53.419348 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m17:13:53.421349 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_customers"
+[0m17:13:53.422373 [debug] [Thread-1 (]: On model.northwind_dw.stg_customers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "model.northwind_dw.stg_customers"} */
+
+                    select table_name, constraint_type from duckdb_constraints()
+                    where lower(database_name) = lower('northwind_dw')
+                      and lower(schema_name) = lower('main_staging')
+                      and constraint_type in ('PRIMARY KEY', 'UNIQUE', 'FOREIGN KEY')
+                    
+[0m17:13:53.425359 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m17:13:53.465346 [debug] [Thread-1 (]: Writing runtime sql for node "model.northwind_dw.stg_customers"
+[0m17:13:53.467391 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_customers"
+[0m17:13:53.468347 [debug] [Thread-1 (]: On model.northwind_dw.stg_customers: BEGIN
+[0m17:13:53.470346 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m17:13:53.470346 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_customers"
+[0m17:13:53.471351 [debug] [Thread-1 (]: On model.northwind_dw.stg_customers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "model.northwind_dw.stg_customers"} */
+
+  
+  create view "northwind_dw"."main_staging"."stg_customers__dbt_tmp" as (
+    select distinct
+    id as customer_id,
+    company,
+    last_name,
+    first_name,
+    email_address,
+    job_title,
+    business_phone,
+    home_phone,
+    mobile_phone,
+    fax_number,
+    address,
+    city,
+    state_province,
+    zip_postal_code,
+    country_region,
+    web_page,
+    notes,
+    attachments
+from "northwind_dw"."raw"."customer"
+  );
+
+[0m17:13:53.473362 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m17:13:53.481350 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_customers"
+[0m17:13:53.482352 [debug] [Thread-1 (]: On model.northwind_dw.stg_customers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "model.northwind_dw.stg_customers"} */
+alter view "northwind_dw"."main_staging"."stg_customers" rename to "stg_customers__dbt_backup"
+[0m17:13:53.483349 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m17:13:53.487347 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_customers"
+[0m17:13:53.487347 [debug] [Thread-1 (]: On model.northwind_dw.stg_customers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "model.northwind_dw.stg_customers"} */
+alter view "northwind_dw"."main_staging"."stg_customers__dbt_tmp" rename to "stg_customers"
+[0m17:13:53.489346 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m17:13:53.510753 [debug] [Thread-1 (]: On model.northwind_dw.stg_customers: COMMIT
+[0m17:13:53.511727 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_customers"
+[0m17:13:53.512756 [debug] [Thread-1 (]: On model.northwind_dw.stg_customers: COMMIT
+[0m17:13:53.517787 [debug] [Thread-1 (]: SQL status: OK in 0.005 seconds
+[0m17:13:53.526726 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_customers"
+[0m17:13:53.526726 [debug] [Thread-1 (]: On model.northwind_dw.stg_customers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "model.northwind_dw.stg_customers"} */
+
+      drop view if exists "northwind_dw"."main_staging"."stg_customers__dbt_backup" cascade
+    
+[0m17:13:53.529147 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m17:13:53.533159 [debug] [Thread-1 (]: On model.northwind_dw.stg_customers: Close
+[0m17:13:53.536160 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '61469505-e587-4c5b-9023-5b1ca76a9378', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019CE12FEF60>]}
+[0m17:13:53.537161 [info ] [Thread-1 (]: 1 of 1 OK created sql view model main_staging.stg_customers .................... [[32mOK[0m in 0.13s]
+[0m17:13:53.538158 [debug] [Thread-1 (]: Finished running node model.northwind_dw.stg_customers
+[0m17:13:53.540156 [debug] [MainThread]: Using duckdb connection "master"
+[0m17:13:53.541158 [debug] [MainThread]: On master: BEGIN
+[0m17:13:53.541158 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m17:13:53.542161 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m17:13:53.543159 [debug] [MainThread]: On master: COMMIT
+[0m17:13:53.543159 [debug] [MainThread]: Using duckdb connection "master"
+[0m17:13:53.543159 [debug] [MainThread]: On master: COMMIT
+[0m17:13:53.544155 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m17:13:53.545157 [debug] [MainThread]: On master: Close
+[0m17:13:53.546157 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m17:13:53.546157 [debug] [MainThread]: Connection 'create_northwind_dw_main_staging' was properly closed.
+[0m17:13:53.547160 [debug] [MainThread]: Connection 'list_northwind_dw_main_staging' was properly closed.
+[0m17:13:53.547160 [debug] [MainThread]: Connection 'model.northwind_dw.stg_customers' was properly closed.
+[0m17:13:53.547160 [info ] [MainThread]: 
+[0m17:13:53.548157 [info ] [MainThread]: Finished running 1 view model in 0 hours 0 minutes and 0.41 seconds (0.41s).
+[0m17:13:53.550160 [debug] [MainThread]: Command end result
+[0m17:13:53.603155 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\target\manifest.json
+[0m17:13:53.607156 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\target\semantic_manifest.json
+[0m17:13:53.610156 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\target\osi_document.json
+[0m17:13:53.621155 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\target\run_results.json
+[0m17:13:53.621155 [info ] [MainThread]: 
+[0m17:13:53.622157 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m17:13:53.623156 [info ] [MainThread]: 
+[0m17:13:53.625158 [info ] [MainThread]: Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=1
+[0m17:13:53.627159 [debug] [MainThread]: Command `dbt run` succeeded at 17:13:53.627159 after 2.25 seconds
+[0m17:13:53.628157 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019CDDA340E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019CDE9D5A30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019CDE9D7FE0>]}
+[0m17:13:53.628157 [debug] [MainThread]: Flushing usage events
+[0m17:13:55.310169 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m17:14:09.056594 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017A9B984050>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017A9BA1DF70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017A9BA1DE50>]}
+
+
+============================== 17:14:09.062590 | 04793396-fed7-4c70-b259-27b79e32c166 ==============================
+[0m17:14:09.062590 [info ] [MainThread]: Running with dbt=1.12.7
+[0m17:14:09.063592 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'version_check': 'True', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\Kimshin\\Documents\\Github\\phinyanat_saivaw_683020056-5', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt run --select stg_customers', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'C:\\Users\\Kimshin\\Documents\\Github\\phinyanat_saivaw_683020056-5\\logs'}
+[0m17:14:09.606535 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '04793396-fed7-4c70-b259-27b79e32c166', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017A9B9C0140>]}
+[0m17:14:09.706821 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '04793396-fed7-4c70-b259-27b79e32c166', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017A9DEFE960>]}
+[0m17:14:09.710851 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m17:14:10.048234 [debug] [MainThread]: checksum: b0a56782480c7b64fd2304136f201a92265791ea20411a573454b046b3210e26, vars: {}, profile: northwind_dw, target: dev, version: 1.12.7
+[0m17:14:10.264540 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m17:14:10.265527 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m17:14:10.265527 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m17:14:10.281624 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '04793396-fed7-4c70-b259-27b79e32c166', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017A997FD880>]}
+[0m17:14:10.476926 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\target\manifest.json
+[0m17:14:10.482090 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\target\semantic_manifest.json
+[0m17:14:10.513229 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\target\osi_document.json
+[0m17:14:10.531233 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '04793396-fed7-4c70-b259-27b79e32c166', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017A9E4B6300>]}
+[0m17:14:10.532231 [info ] [MainThread]: Found 15 models, 20 data tests, 9 sources, 512 macros
+[0m17:14:10.533228 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '04793396-fed7-4c70-b259-27b79e32c166', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017A9E7BD9A0>]}
+[0m17:14:10.537230 [info ] [MainThread]: 
+[0m17:14:10.538245 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m17:14:10.539229 [info ] [MainThread]: 
+[0m17:14:10.540258 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m17:14:10.542244 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_northwind_dw'
+[0m17:14:10.632419 [debug] [ThreadPool]: Using duckdb connection "list_northwind_dw"
+[0m17:14:10.633416 [debug] [ThreadPool]: On list_northwind_dw: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "connection_name": "list_northwind_dw"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"northwind_dw"'
+    
+  
+  
+[0m17:14:10.634418 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m17:14:10.697535 [debug] [ThreadPool]: SQL status: OK in 0.063 seconds
+[0m17:14:10.699529 [debug] [ThreadPool]: On list_northwind_dw: Close
+[0m17:14:10.701532 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_northwind_dw, now create_northwind_dw_main_staging)
+[0m17:14:10.701532 [debug] [ThreadPool]: Creating schema "database: "northwind_dw"
+schema: "main_staging"
+"
+[0m17:14:10.712534 [debug] [ThreadPool]: Using duckdb connection "create_northwind_dw_main_staging"
+[0m17:14:10.713535 [debug] [ThreadPool]: On create_northwind_dw_main_staging: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "connection_name": "create_northwind_dw_main_staging"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='northwind_dw'
+        and type != 'duckdb'
+    
+  
+[0m17:14:10.714537 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m17:14:10.716540 [debug] [ThreadPool]: SQL status: OK in 0.003 seconds
+[0m17:14:10.718531 [debug] [ThreadPool]: Using duckdb connection "create_northwind_dw_main_staging"
+[0m17:14:10.718531 [debug] [ThreadPool]: On create_northwind_dw_main_staging: BEGIN
+[0m17:14:10.719530 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m17:14:10.720531 [debug] [ThreadPool]: Using duckdb connection "create_northwind_dw_main_staging"
+[0m17:14:10.720531 [debug] [ThreadPool]: On create_northwind_dw_main_staging: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "connection_name": "create_northwind_dw_main_staging"} */
+
+    
+    
+        create schema if not exists "northwind_dw"."main_staging"
+    
+[0m17:14:10.721529 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m17:14:10.723115 [debug] [ThreadPool]: On create_northwind_dw_main_staging: COMMIT
+[0m17:14:10.724129 [debug] [ThreadPool]: Using duckdb connection "create_northwind_dw_main_staging"
+[0m17:14:10.724129 [debug] [ThreadPool]: On create_northwind_dw_main_staging: COMMIT
+[0m17:14:10.725135 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m17:14:10.725135 [debug] [ThreadPool]: On create_northwind_dw_main_staging: Close
+[0m17:14:10.733128 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_northwind_dw_main_warehouse'
+[0m17:14:10.740128 [debug] [ThreadPool]: Using duckdb connection "list_northwind_dw_main_warehouse"
+[0m17:14:10.740128 [debug] [ThreadPool]: On list_northwind_dw_main_warehouse: BEGIN
+[0m17:14:10.741128 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m17:14:10.742133 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m17:14:10.742133 [debug] [ThreadPool]: Using duckdb connection "list_northwind_dw_main_warehouse"
+[0m17:14:10.742133 [debug] [ThreadPool]: On list_northwind_dw_main_warehouse: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "connection_name": "list_northwind_dw_main_warehouse"} */
+select
+      'northwind_dw' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main_warehouse'
+    and lower(table_catalog) = 'northwind_dw'
+  
+[0m17:14:10.769840 [debug] [ThreadPool]: SQL status: OK in 0.027 seconds
+[0m17:14:10.773836 [debug] [ThreadPool]: On list_northwind_dw_main_warehouse: ROLLBACK
+[0m17:14:10.774835 [debug] [ThreadPool]: On list_northwind_dw_main_warehouse: Close
+[0m17:14:10.775845 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_northwind_dw_main_warehouse, now list_northwind_dw_main_staging)
+[0m17:14:10.778837 [debug] [ThreadPool]: Using duckdb connection "list_northwind_dw_main_staging"
+[0m17:14:10.779837 [debug] [ThreadPool]: On list_northwind_dw_main_staging: BEGIN
+[0m17:14:10.779837 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m17:14:10.780842 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m17:14:10.781836 [debug] [ThreadPool]: Using duckdb connection "list_northwind_dw_main_staging"
+[0m17:14:10.781836 [debug] [ThreadPool]: On list_northwind_dw_main_staging: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "connection_name": "list_northwind_dw_main_staging"} */
+select
+      'northwind_dw' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'main_staging'
+    and lower(table_catalog) = 'northwind_dw'
+  
+[0m17:14:10.785832 [debug] [ThreadPool]: SQL status: OK in 0.004 seconds
+[0m17:14:10.787835 [debug] [ThreadPool]: On list_northwind_dw_main_staging: ROLLBACK
+[0m17:14:10.789835 [debug] [ThreadPool]: On list_northwind_dw_main_staging: Close
+[0m17:14:10.792837 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '04793396-fed7-4c70-b259-27b79e32c166', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017A9E2CD400>]}
+[0m17:14:10.792837 [debug] [MainThread]: Using duckdb connection "master"
+[0m17:14:10.793836 [debug] [MainThread]: On master: BEGIN
+[0m17:14:10.793836 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m17:14:10.794835 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m17:14:10.795833 [debug] [MainThread]: On master: COMMIT
+[0m17:14:10.795833 [debug] [MainThread]: Using duckdb connection "master"
+[0m17:14:10.795833 [debug] [MainThread]: On master: COMMIT
+[0m17:14:10.796835 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m17:14:10.796835 [debug] [MainThread]: On master: Close
+[0m17:14:10.803837 [debug] [Thread-1 (]: Began running node model.northwind_dw.stg_customers
+[0m17:14:10.804837 [info ] [Thread-1 (]: 1 of 1 START sql view model main_staging.stg_customers ......................... [RUN]
+[0m17:14:10.805838 [debug] [Thread-1 (]: Acquiring new duckdb connection 'model.northwind_dw.stg_customers'
+[0m17:14:10.808840 [debug] [Thread-1 (]: Began compiling node model.northwind_dw.stg_customers
+[0m17:14:10.818838 [debug] [Thread-1 (]: Writing injected SQL for node "model.northwind_dw.stg_customers"
+[0m17:14:10.819899 [debug] [Thread-1 (]: Began executing node model.northwind_dw.stg_customers
+[0m17:14:10.820838 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_customers"
+[0m17:14:10.821834 [debug] [Thread-1 (]: On model.northwind_dw.stg_customers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "model.northwind_dw.stg_customers"} */
+select database_name, type from duckdb_databases()
+[0m17:14:10.823841 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m17:14:10.824853 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m17:14:10.826836 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_customers"
+[0m17:14:10.826836 [debug] [Thread-1 (]: On model.northwind_dw.stg_customers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "model.northwind_dw.stg_customers"} */
+
+                    select table_name, constraint_type from duckdb_constraints()
+                    where lower(database_name) = lower('northwind_dw')
+                      and lower(schema_name) = lower('main_staging')
+                      and constraint_type in ('PRIMARY KEY', 'UNIQUE', 'FOREIGN KEY')
+                    
+[0m17:14:10.828874 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m17:14:10.870839 [debug] [Thread-1 (]: Writing runtime sql for node "model.northwind_dw.stg_customers"
+[0m17:14:10.872883 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_customers"
+[0m17:14:10.873838 [debug] [Thread-1 (]: On model.northwind_dw.stg_customers: BEGIN
+[0m17:14:10.873838 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m17:14:10.874836 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_customers"
+[0m17:14:10.874836 [debug] [Thread-1 (]: On model.northwind_dw.stg_customers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "model.northwind_dw.stg_customers"} */
+
+  
+  create view "northwind_dw"."main_staging"."stg_customers__dbt_tmp" as (
+    select distinct
+    id as customer_id,
+    company,
+    last_name,
+    first_name,
+    email_address,
+    job_title,
+    business_phone,
+    home_phone,
+    mobile_phone,
+    fax_number,
+    address,
+    city,
+    state_province,
+    zip_postal_code,
+    country_region,
+    web_page,
+    notes,
+    attachments
+from "northwind_dw"."raw"."customer"
+  );
+
+[0m17:14:10.876835 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m17:14:10.886837 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_customers"
+[0m17:14:10.887838 [debug] [Thread-1 (]: On model.northwind_dw.stg_customers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "model.northwind_dw.stg_customers"} */
+alter view "northwind_dw"."main_staging"."stg_customers" rename to "stg_customers__dbt_backup"
+[0m17:14:10.889837 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m17:14:10.892836 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_customers"
+[0m17:14:10.892836 [debug] [Thread-1 (]: On model.northwind_dw.stg_customers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "model.northwind_dw.stg_customers"} */
+alter view "northwind_dw"."main_staging"."stg_customers__dbt_tmp" rename to "stg_customers"
+[0m17:14:10.893886 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m17:14:10.915836 [debug] [Thread-1 (]: On model.northwind_dw.stg_customers: COMMIT
+[0m17:14:10.916838 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_customers"
+[0m17:14:10.916838 [debug] [Thread-1 (]: On model.northwind_dw.stg_customers: COMMIT
+[0m17:14:10.923025 [debug] [Thread-1 (]: SQL status: OK in 0.006 seconds
+[0m17:14:10.932028 [debug] [Thread-1 (]: Using duckdb connection "model.northwind_dw.stg_customers"
+[0m17:14:10.933025 [debug] [Thread-1 (]: On model.northwind_dw.stg_customers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "northwind_dw", "target_name": "dev", "node_id": "model.northwind_dw.stg_customers"} */
+
+      drop view if exists "northwind_dw"."main_staging"."stg_customers__dbt_backup" cascade
+    
+[0m17:14:10.936252 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m17:14:10.939260 [debug] [Thread-1 (]: On model.northwind_dw.stg_customers: Close
+[0m17:14:10.942267 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '04793396-fed7-4c70-b259-27b79e32c166', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017A9EA82BA0>]}
+[0m17:14:10.943264 [info ] [Thread-1 (]: 1 of 1 OK created sql view model main_staging.stg_customers .................... [[32mOK[0m in 0.14s]
+[0m17:14:10.943264 [debug] [Thread-1 (]: Finished running node model.northwind_dw.stg_customers
+[0m17:14:10.947263 [debug] [MainThread]: Using duckdb connection "master"
+[0m17:14:10.947263 [debug] [MainThread]: On master: BEGIN
+[0m17:14:10.948263 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m17:14:10.949261 [debug] [MainThread]: SQL status: OK in 0.001 seconds
+[0m17:14:10.949261 [debug] [MainThread]: On master: COMMIT
+[0m17:14:10.950264 [debug] [MainThread]: Using duckdb connection "master"
+[0m17:14:10.950264 [debug] [MainThread]: On master: COMMIT
+[0m17:14:10.951263 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m17:14:10.951263 [debug] [MainThread]: On master: Close
+[0m17:14:10.952265 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m17:14:10.952265 [debug] [MainThread]: Connection 'create_northwind_dw_main_staging' was properly closed.
+[0m17:14:10.952265 [debug] [MainThread]: Connection 'list_northwind_dw_main_staging' was properly closed.
+[0m17:14:10.953263 [debug] [MainThread]: Connection 'model.northwind_dw.stg_customers' was properly closed.
+[0m17:14:10.953263 [info ] [MainThread]: 
+[0m17:14:10.953263 [info ] [MainThread]: Finished running 1 view model in 0 hours 0 minutes and 0.41 seconds (0.41s).
+[0m17:14:10.954262 [debug] [MainThread]: Command end result
+[0m17:14:11.034262 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\target\manifest.json
+[0m17:14:11.042261 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\target\semantic_manifest.json
+[0m17:14:11.049262 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\target\osi_document.json
+[0m17:14:11.065260 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\target\run_results.json
+[0m17:14:11.066262 [info ] [MainThread]: 
+[0m17:14:11.067260 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m17:14:11.068260 [info ] [MainThread]: 
+[0m17:14:11.068260 [info ] [MainThread]: Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=1
+[0m17:14:11.071265 [debug] [MainThread]: Command `dbt run` succeeded at 17:14:11.070264 after 2.27 seconds
+[0m17:14:11.072262 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017A9C0F6D20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017A9C042AB0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000017A9DBDF740>]}
+[0m17:14:11.073261 [debug] [MainThread]: Flushing usage events
+[0m17:14:12.678865 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m17:14:49.052140 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E14DAFFDD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E14DAFE090>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E14DAFDE20>]}
+
+
+============================== 17:14:49.057137 | 984dcea1-c7d5-4526-8406-4b3e65e7b9d4 ==============================
+[0m17:14:49.057137 [info ] [MainThread]: Running with dbt=1.12.7
+[0m17:14:49.058140 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'maximum_seed_size_mib': '1', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\Kimshin\\Documents\\Github\\phinyanat_saivaw_683020056-5', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'invocation_command': 'dbt run --select stg_customers', 'log_path': 'C:\\Users\\Kimshin\\Documents\\Github\\phinyanat_saivaw_683020056-5\\logs'}
+[0m17:14:49.506903 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '984dcea1-c7d5-4526-8406-4b3e65e7b9d4', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E15002CE00>]}
+[0m17:14:49.590902 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '984dcea1-c7d5-4526-8406-4b3e65e7b9d4', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E14E235430>]}
+[0m17:14:49.593905 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m17:14:49.881903 [debug] [MainThread]: checksum: b0a56782480c7b64fd2304136f201a92265791ea20411a573454b046b3210e26, vars: {}, profile: northwind_dw, target: dev, version: 1.12.7
+[0m17:14:49.882906 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+'charmap' codec can't decode byte 0x81 in position 73: character maps to <undefined>
+[0m17:14:49.885905 [error] [MainThread]: Traceback (most recent call last):
+  File "C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\.venv\Lib\site-packages\dbt\cli\requires.py", line 198, in wrapper
+    result, success = func(*args, **kwargs)
+                      ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\.venv\Lib\site-packages\dbt\cli\requires.py", line 144, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\.venv\Lib\site-packages\dbt\cli\requires.py", line 295, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\.venv\Lib\site-packages\dbt\cli\requires.py", line 340, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\.venv\Lib\site-packages\dbt\cli\requires.py", line 387, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\.venv\Lib\site-packages\dbt\cli\requires.py", line 403, in wrapper
+    setup_manifest(ctx, write=write, write_perf_info=write_perf_info)
+  File "C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\.venv\Lib\site-packages\dbt\cli\requires.py", line 478, in setup_manifest
+    ctx.obj["manifest"] = parse_manifest(
+                          ^^^^^^^^^^^^^^^
+  File "C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\.venv\Lib\site-packages\dbt\parser\manifest.py", line 2671, in parse_manifest
+    manifest = ManifestLoader.get_full_manifest(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\.venv\Lib\site-packages\dbt\parser\manifest.py", line 353, in get_full_manifest
+    loader = cls(
+             ^^^^
+  File "C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\.venv\Lib\site-packages\dbt\parser\manifest.py", line 304, in __init__
+    self.manifest.state_check = self.build_manifest_state_check()
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Kimshin\Documents\Github\phinyanat_saivaw_683020056-5\.venv\Lib\site-packages\dbt\parser\manifest.py", line 1210, in build_manifest_state_check
+    project_hashes[name] = FileHash.from_contents(fp.read())
+                                                  ^^^^^^^^^
+  File "C:\Users\Kimshin\AppData\Local\Programs\Python\Python312\Lib\encodings\cp874.py", line 23, in decode
+    return codecs.charmap_decode(input,self.errors,decoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeDecodeError: 'charmap' codec can't decode byte 0x81 in position 73: character maps to <undefined>
+
+[0m17:14:49.886903 [debug] [MainThread]: Command `dbt run` failed at 17:14:49.886903 after 1.03 seconds
+[0m17:14:49.887907 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E14E2A51C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E14FE219A0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E15034B680>]}
+[0m17:14:49.887907 [debug] [MainThread]: Flushing usage events
+[0m17:14:51.505934 [debug] [MainThread]: An error was encountered while trying to flush usage events
