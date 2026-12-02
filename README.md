@@ -1,13 +1,16 @@
 # phinyanat_saivaw_683020056-5
-Phinyanat_Saivaw_683020056-5
 
-- Create python env. with the
-name: .venv
-`python -m venv .venv`
+สร้างและเปิดใช้งาน virtual environment ก่อนติดตั้ง dependencies เพื่อให้ติดตั้ง
+แพ็กเกจลงใน Python environment เดียวกับที่ใช้รันสคริปต์:
 
-``` python
+```bash
 python -m venv .venv
-pip install -r requirements.txt
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+```
 
-print(`Hello World`)
+จากนั้นรัน SQL query ได้ เช่น:
+
+```bash
+python scripts/query.py "SELECT table_name, table_type FROM information_schema.tables WHERE table_schema = 'main_staging' ORDER BY table_name"
 ```

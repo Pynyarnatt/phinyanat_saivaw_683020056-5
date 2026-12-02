@@ -13,9 +13,13 @@ sources:
         description: รายละเอียดคำสั่งซื้อ
       - name: orders
         description: คำสั่งซื้อ
+      - name: legacy_orders
+        description: คำสั่งซื้อจากระบบเดิม
       - name: products
         description: สินค้า
       - name: shippers
         description: ผู้ขนส่ง
       - name: suppliers
         description: ผู้จำหน่ายสินค้า
+      - name: legacy_order_details
+        description: รายละเอียดคำสั่งซื้อจากระบบเดิมเก่า
