@@ -5979,3 +5979,73 @@ There are 1 unused configuration paths:
 [0m07:28:39.680623 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x74b9db215090>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x74b9d4ff9310>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x74b9d4ff9550>]}
 [0m07:28:39.681285 [debug] [MainThread]: Flushing usage events
 [0m07:28:41.607436 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m07:29:09.502887 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b2662058d70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b2664223390>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b266085bc50>]}
+
+
+============================== 07:29:09.508396 | 63be753c-b6f2-409d-aaa5-0967d98530a7 ==============================
+[0m07:29:09.508396 [info ] [MainThread]: Running with dbt=1.12.7
+[0m07:29:09.509573 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'static_parser': 'True', 'partial_parse': 'True', 'warn_error': 'None', 'hints_enabled': 'True', 'send_anonymous_usage_stats': 'True', 'profiles_dir': '/workspaces/phinyanat_saivaw_683020056-5', 'no_print': 'None', 'use_experimental_parser': 'False', 'fail_fast': 'False', 'empty': 'False', 'invocation_command': 'dbt run --select legacy_order_details', 'maximum_seed_size_mib': '1', 'quiet': 'False', 'log_path': '/workspaces/phinyanat_saivaw_683020056-5/logs', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'log_cache_events': 'False', 'debug': 'False', 'target_path': 'None', 'introspect': 'True', 'log_format': 'default', 'write_json': 'True', 'indirect_selection': 'eager', 'cache_selected_only': 'False', 'use_colors': 'True', 'printer_width': '80'}
+[0m07:29:09.850303 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '63be753c-b6f2-409d-aaa5-0967d98530a7', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b265bb5b820>]}
+[0m07:29:09.931091 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '63be753c-b6f2-409d-aaa5-0967d98530a7', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b2660a1e250>]}
+[0m07:29:09.933320 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m07:29:10.082886 [debug] [MainThread]: checksum: b0a56782480c7b64fd2304136f201a92265791ea20411a573454b046b3210e26, vars: {}, profile: northwind_dw, target: dev, version: 1.12.7
+[0m07:29:10.220348 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m07:29:10.220899 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m07:29:10.221310 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m07:29:10.229130 [warn ] [MainThread]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.northwind_dw.warehouse
+[0m07:29:10.234026 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '63be753c-b6f2-409d-aaa5-0967d98530a7', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b265b61fd50>]}
+[0m07:29:10.439064 [debug] [MainThread]: Wrote artifact WritableManifest to /workspaces/phinyanat_saivaw_683020056-5/target/manifest.json
+[0m07:29:10.441615 [debug] [MainThread]: Wrote artifact SemanticManifest to /workspaces/phinyanat_saivaw_683020056-5/target/semantic_manifest.json
+[0m07:29:10.456672 [debug] [MainThread]: Wrote artifact OsiDocument to /workspaces/phinyanat_saivaw_683020056-5/target/osi_document.json
+[0m07:29:10.466769 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '63be753c-b6f2-409d-aaa5-0967d98530a7', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b265b4b7980>]}
+[0m07:29:10.467917 [info ] [MainThread]: Found 9 models, 9 sources, 512 macros
+[0m07:29:10.468771 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '63be753c-b6f2-409d-aaa5-0967d98530a7', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b265b33b850>]}
+[0m07:29:10.469882 [warn ] [MainThread]: [[33mWARNING[0m]: The selection criterion 'legacy_order_details' does not match any enabled nodes
+[0m07:29:10.472076 [warn ] [MainThread]: [[33mWARNING[0m]: Nothing to do. Try checking your model configs and model specification args
+[0m07:29:10.474780 [debug] [MainThread]: Command end result
+[0m07:29:10.510965 [debug] [MainThread]: Wrote artifact WritableManifest to /workspaces/phinyanat_saivaw_683020056-5/target/manifest.json
+[0m07:29:10.513171 [debug] [MainThread]: Wrote artifact SemanticManifest to /workspaces/phinyanat_saivaw_683020056-5/target/semantic_manifest.json
+[0m07:29:10.515259 [debug] [MainThread]: Wrote artifact OsiDocument to /workspaces/phinyanat_saivaw_683020056-5/target/osi_document.json
+[0m07:29:10.519086 [debug] [MainThread]: Wrote artifact RunExecutionResult to /workspaces/phinyanat_saivaw_683020056-5/target/run_results.json
+[0m07:29:10.520204 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 1.1405957, "process_in_blocks": "0", "process_kernel_time": 0.36731, "process_mem_max_rss": "161916", "process_out_blocks": "2680", "process_user_time": 3.932211}
+[0m07:29:10.520879 [debug] [MainThread]: Command `dbt run` succeeded at 07:29:10.520725 after 1.14 seconds
+[0m07:29:10.521586 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b26616f1090>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b265b349310>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7b265b349550>]}
+[0m07:29:10.522285 [debug] [MainThread]: Flushing usage events
+[0m07:29:11.442564 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m07:30:17.910070 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7d3098fa4d70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7d309b003390>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7d3097943c50>]}
+
+
+============================== 07:30:17.913568 | 25fc05a3-cc02-4938-bd5a-381af4820ca0 ==============================
+[0m07:30:17.913568 [info ] [MainThread]: Running with dbt=1.12.7
+[0m07:30:17.914322 [debug] [MainThread]: running dbt with arguments {'log_path': '/workspaces/phinyanat_saivaw_683020056-5/logs', 'quiet': 'False', 'empty': 'False', 'partial_parse': 'True', 'hints_enabled': 'True', 'warn_error': 'None', 'fail_fast': 'False', 'debug': 'False', 'maximum_seed_size_mib': '1', 'indirect_selection': 'eager', 'profiles_dir': '/workspaces/phinyanat_saivaw_683020056-5', 'target_path': 'None', 'use_colors': 'True', 'log_cache_events': 'False', 'use_experimental_parser': 'False', 'send_anonymous_usage_stats': 'True', 'printer_width': '80', 'no_print': 'None', 'invocation_command': 'dbt run --select legacy_order_details', 'write_json': 'True', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'cache_selected_only': 'False', 'introspect': 'True', 'static_parser': 'True', 'log_format': 'default'}
+[0m07:30:18.260626 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '25fc05a3-cc02-4938-bd5a-381af4820ca0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7d3092a0f820>]}
+[0m07:30:18.342338 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '25fc05a3-cc02-4938-bd5a-381af4820ca0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7d309790e250>]}
+[0m07:30:18.344541 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m07:30:18.482884 [debug] [MainThread]: checksum: b0a56782480c7b64fd2304136f201a92265791ea20411a573454b046b3210e26, vars: {}, profile: northwind_dw, target: dev, version: 1.12.7
+[0m07:30:18.621963 [debug] [MainThread]: Partial parsing enabled: 1 files deleted, 1 files added, 0 files changed.
+[0m07:30:18.622682 [debug] [MainThread]: Partial parsing: added file: northwind_dw://models/staging/stg_legacy_order_datails.sql
+[0m07:30:18.623107 [debug] [MainThread]: Partial parsing: deleted file: northwind_dw://models/staging/stg_lrgacy_order_datails.sql
+[0m07:30:18.979744 [warn ] [MainThread]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.northwind_dw.warehouse
+[0m07:30:18.984349 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '25fc05a3-cc02-4938-bd5a-381af4820ca0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7d3092addc50>]}
+[0m07:30:19.180866 [debug] [MainThread]: Wrote artifact WritableManifest to /workspaces/phinyanat_saivaw_683020056-5/target/manifest.json
+[0m07:30:19.183310 [debug] [MainThread]: Wrote artifact SemanticManifest to /workspaces/phinyanat_saivaw_683020056-5/target/semantic_manifest.json
+[0m07:30:19.199243 [debug] [MainThread]: Wrote artifact OsiDocument to /workspaces/phinyanat_saivaw_683020056-5/target/osi_document.json
+[0m07:30:19.207884 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '25fc05a3-cc02-4938-bd5a-381af4820ca0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7d3091d43c50>]}
+[0m07:30:19.208438 [info ] [MainThread]: Found 9 models, 9 sources, 512 macros
+[0m07:30:19.209011 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '25fc05a3-cc02-4938-bd5a-381af4820ca0', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7d3091d52cf0>]}
+[0m07:30:19.209774 [warn ] [MainThread]: [[33mWARNING[0m]: The selection criterion 'legacy_order_details' does not match any enabled nodes
+[0m07:30:19.211845 [warn ] [MainThread]: [[33mWARNING[0m]: Nothing to do. Try checking your model configs and model specification args
+[0m07:30:19.212869 [debug] [MainThread]: Command end result
+[0m07:30:19.258674 [debug] [MainThread]: Wrote artifact WritableManifest to /workspaces/phinyanat_saivaw_683020056-5/target/manifest.json
+[0m07:30:19.261002 [debug] [MainThread]: Wrote artifact SemanticManifest to /workspaces/phinyanat_saivaw_683020056-5/target/semantic_manifest.json
+[0m07:30:19.263069 [debug] [MainThread]: Wrote artifact OsiDocument to /workspaces/phinyanat_saivaw_683020056-5/target/osi_document.json
+[0m07:30:19.266964 [debug] [MainThread]: Wrote artifact RunExecutionResult to /workspaces/phinyanat_saivaw_683020056-5/target/run_results.json
+[0m07:30:19.268124 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 1.4593177, "process_in_blocks": "0", "process_kernel_time": 0.336317, "process_mem_max_rss": "164664", "process_out_blocks": "3896", "process_user_time": 4.285558}
+[0m07:30:19.268761 [debug] [MainThread]: Command `dbt run` succeeded at 07:30:19.268645 after 1.46 seconds
+[0m07:30:19.269243 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7d3098609090>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7d3091d61fd0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7d3091d622d0>]}
+[0m07:30:19.269774 [debug] [MainThread]: Flushing usage events
+[0m07:30:20.181038 [debug] [MainThread]: An error was encountered while trying to flush usage events
