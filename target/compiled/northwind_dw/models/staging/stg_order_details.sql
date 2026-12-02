@@ -1,13 +1,13 @@
 select
-    'legacy' as source_system,
+    'current' as source_system,
     id as order_detail_id,
     order_id,
     product_id,
     quantity,
     unit_price,
-    cast(discount as double) as discount,
-    cast(date_allocated as date) as date_allocated,
+    cast(discount as decimal(10, 2)) as discount,
     status_id,
+    try_cast(nullif(trim(date_allocated), '') as date) as date_allocated,
     purchase_order_id,
     inventory_id
-from "northwind_dw"."raw"."legacy_order_details"
+from "northwind_dw"."raw"."order_details"
