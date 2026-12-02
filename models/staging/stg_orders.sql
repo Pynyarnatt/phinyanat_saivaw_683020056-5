@@ -12,7 +12,7 @@ select
     ship_state_province,
     ship_zip_postal_code,
     ship_country_region,
-    shipping_fee,
+    cast(shipping_fee as decimal(12, 2)) as shipping_fee,
     taxes,
     payment_type,
     cast(try_strptime(paid_date, '%m/%d/%Y %H:%M:%S') as date) as paid_date,
