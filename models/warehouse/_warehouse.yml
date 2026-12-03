@@ -38,6 +38,14 @@ models:
 
   - name: fact_sales
     columns:
+      - name: source_system
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['current', 'legacy']
+      - name: order_id
+        data_tests: [not_null]
       - name: order_date_key
         data_tests:
           - not_null
@@ -73,9 +81,5 @@ models:
               arguments:
                 to: ref('dim_shipper')
                 field: shipper_key
-      - name: source_system
-        data_tests:
-          - not_null
-          - accepted_values:
-              arguments:
-                values: ['current', 'legacy']
+      - name: insertion_timestamp
+        data_tests: [not_null]

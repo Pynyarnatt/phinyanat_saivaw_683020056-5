@@ -3,27 +3,27 @@
     "parsed_path_count": 153,
     "static_analysis_path_count": 15,
     "static_analysis_parsed_path_count": 15,
-    "is_partial_parse_enabled": true,
+    "is_partial_parse_enabled": false,
     "is_static_analysis_enabled": true,
-    "read_files_elapsed": 0.05952170002274215,
-    "load_macros_elapsed": 0.8800972000462934,
-    "parse_project_elapsed": 1.0164111999911256,
-    "patch_sources_elapsed": 0.03299799998058006,
-    "process_manifest_elapsed": 0.058535900025162846,
-    "load_all_elapsed": 2.373414000030607,
+    "read_files_elapsed": 0.018314081999960763,
+    "load_macros_elapsed": 0.8634611620000214,
+    "parse_project_elapsed": 0.9867978679999396,
+    "patch_sources_elapsed": 0.028689396999880046,
+    "process_manifest_elapsed": 0.03866067000012663,
+    "load_all_elapsed": 2.0175241730000835,
     "projects": [
         {
             "project_name": "northwind_dw",
-            "elapsed": 1.013593099953141,
+            "elapsed": 0.9832284409999374,
             "parsers": [
                 {
                     "parser": "model",
-                    "elapsed": 0.3516047000302933,
+                    "elapsed": 0.32857681899986346,
                     "parsed_path_count": 15
                 },
                 {
                     "parser": "test",
-                    "elapsed": 0.660439100000076,
+                    "elapsed": 0.652703049000138,
                     "parsed_path_count": 2
                 }
             ],
@@ -31,17 +31,17 @@
         },
         {
             "project_name": "dbt_duckdb",
-            "elapsed": 0.0012204000377096236,
+            "elapsed": 0.001573363999796129,
             "parsers": [],
             "parsed_path_count": 0
         },
         {
             "project_name": "dbt",
-            "elapsed": 0.00136599998222664,
+            "elapsed": 0.0018051499998819054,
             "parsers": [
                 {
                     "parser": "doc",
-                    "elapsed": 0.00022220000391826034,
+                    "elapsed": 0.00034380200008854445,
                     "parsed_path_count": 1
                 }
             ],
