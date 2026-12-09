@@ -102,7 +102,7 @@ select
     current_timestamp as insertion_timestamp
 from order_lines as ol
 left join {{ ref('dim_date') }} as dd
-    on ol.order_date = dd.full_date
+    on ol.order_date = dd.date_day
 left join {{ ref('dim_customer') }} as dc
     on ol.customer_id = dc.customer_id
 left join {{ ref('dim_employee') }} as de

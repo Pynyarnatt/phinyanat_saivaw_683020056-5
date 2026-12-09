@@ -19,7 +19,7 @@ with known_shippers as (
         web_page,
         notes,
         attachments
-    from {{ ref('stg_shippers') }}
+    from {{ ref('stg_shipper') }}
 ),
 unknown_shipper as (
     select
