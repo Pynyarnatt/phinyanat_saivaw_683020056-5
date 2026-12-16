@@ -46,3 +46,12 @@ escape character
 python scripts/query.py "SELECT table_name, table_type FROM information_schema.tables WHERE table_schema = 'main_staging' ORDER BY table_name"
 ```
 
+## รัน Streamlit app
+
+แอป `app2.py` อ่านรายชื่อตารางและข้อมูลตัวอย่างจาก schema `main_warehouse`
+ในไฟล์ `northwind_dw.duckdb` โดยเชื่อมต่อแบบอ่านอย่างเดียว:
+
+```bash
+python -m streamlit run app2.py
+```
+

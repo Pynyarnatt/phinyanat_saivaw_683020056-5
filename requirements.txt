@@ -120,6 +120,7 @@ soupsieve==3.0.4
 sqlglot==30.33.0
 sqlparse==0.6.1
 stack-data==0.6.3
+streamlit==1.68.0
 tabulate==0.10.0
 terminado==0.18.1
 text-unidecode==1.3
